@@ -1,6 +1,6 @@
 # 📈 Weekly Brainrot Trends Report
     
-**Generated:** 2026-11-29
+**Generated:** 2026-12-06
 
 ---
 
